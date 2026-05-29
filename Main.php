@@ -11,8 +11,7 @@ function lerInput(string $mensagem): string {
 function lerString(string $mensagem, ?string $valorAnterior = null): string {
     while (true) {
         $input = lerInput($mensagem);
-        
-        // Se o usuário digitou vazio MAS existe um valor anterior, retorna o antigo
+    
         if ($input === '' && $valorAnterior !== null) {
             return $valorAnterior;
         }
@@ -26,7 +25,6 @@ function lerInt(string $mensagem, ?int $valorAnterior = null): int {
     while (true) {
         $input = lerInput($mensagem);
         
-        // Se o usuário digitou vazio MAS existe um valor anterior, retorna o antigo
         if ($input === '' && $valorAnterior !== null) {
             return $valorAnterior;
         }
@@ -42,7 +40,6 @@ function lerBool(string $mensagem, ?bool $valorAnterior = null): bool {
     while (true) {
         $input = lerInput($mensagem . " (s/n): ");
         
-        // Se o usuário digitou vazio MAS existe um valor anterior, retorna o antigo
         if ($input === '' && $valorAnterior !== null) {
             return $valorAnterior;
         }
